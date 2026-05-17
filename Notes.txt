@@ -1,0 +1,2 @@
+This is a space for me to learn, practice and create data structures and algorithms.
+Resource : Grokking algorithms
